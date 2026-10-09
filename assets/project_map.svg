@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
 <rect x="0" y="0" width="1600" height="1100" rx="0" fill="#f5f2e9"/>
-<text x="52" y="44.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#23392f">CHEMODANCHIKI  /  PRODUCT BOOK  /  09.10.2026</text>
+<text x="52" y="44.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#23392f">CHEMODANCHIKI  /  PRODUCT BOOK  /  10.10.2026</text>
 <text x="52" y="125.2" font-family="Arial, sans-serif" font-size="54" font-weight="700" fill="#23392f">Библиотека редких вещей</text>
 <text x="54" y="178.8" font-family="Arial, sans-serif" font-size="26" font-weight="400" fill="#23392f">Проектор на выходные. Понятные условия. Получение рядом.</text>
 <rect x="1150" y="35" width="397" height="49" rx="8" fill="#23392f"/>
-<text x="1170" y="63.4" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">КОНЦЕПЦИЯ · ДО ПРОВЕРКИ</text>
+<text x="1170" y="63.4" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">ПЛАН ЛОКАЛЬНОГО ПИЛОТА</text>
 <path d="M52 212 L1548 212" stroke="#cbd1c6"/>
 <text x="52" y="247.0" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#23392f">ОДИН ПОЛНЫЙ ЦИКЛ</text>
 <text x="290" y="249.0" font-family="Arial, sans-serif" font-size="25" font-weight="400" fill="#23392f">Выбрать → согласовать → получить → использовать → вернуть</text>
@@ -13,9 +13,9 @@
 <text x="81" y="337.2" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#23392f">01</text>
 <text x="128" y="341.2" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#23392f">Человек и задача</text>
 <path d="M72 369 L516 369" stroke="#cbd1c6"/>
-<text x="72" y="402.2" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#23392f">18–30 лет; вещь нужна на 1–7 дней.</text>
-<text x="72" y="427.2" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#23392f">Основной сценарий: проектор для вечеринки.</text>
-<text x="72" y="452.2" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#23392f">Недавний опыт — за последние 3 месяца.</text>
+<text x="72" y="402.2" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#23392f">Студенты РЭУ, 18–30 лет.</text>
+<text x="72" y="427.2" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#23392f">Общежитие: Ботаническая улица, 11.</text>
+<text x="72" y="452.2" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#23392f">Проектор на выходные; опыт за 3 месяца.</text>
 <text x="72" y="477.2" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#23392f">Включаем и беспроблемные эпизоды.</text>
 <text x="72" y="502.2" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#23392f"></text>
 <text x="72" y="527.2" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#23392f">Проверка: 5–7 интервью; минимум 3 по С2.</text>
@@ -80,7 +80,7 @@
 <text x="1084" y="853.2" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#23392f">Комиссия минус труд, расходы и потери.</text>
 <text x="1084" y="878.2" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#23392f">Залог не входит в выручку.</text>
 <path d="M52 975 L1548 975" stroke="#cbd1c6"/>
-<text x="52" y="1014.0" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#23392f">ГОТОВО: документы С1–С4, формы данных и план проверки.</text>
-<text x="52" y="1045.2" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#23392f">НУЖНЫ ДАННЫЕ: команда и локация, интервью, фонд, С5 и ссылки на Unidraw.</text>
-<text x="1320" y="1037.2" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#23392f">Версия 0.1</text>
+<text x="52" y="1014.0" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#23392f">КОМАНДА 304 · 15.27Д-ИСТ03/25б · РЭУ им. Г. В. Плеханова</text>
+<text x="52" y="1045.2" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#23392f">Чибисов — AI &amp; Data и координация; Титов — Product &amp; Research; Фролов — Delivery &amp; Business.</text>
+<text x="1320" y="1037.2" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#23392f">Версия 0.2</text>
 </svg>

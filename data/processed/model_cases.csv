@@ -1,0 +1,4 @@
+case_id,source,item,need,search_active_minutes_assumed,rental_total_rub_assumed,current_option,result,question_to_test
+M01,educational_simulation,projector,weekend_show,40,1200,commercial_rental,show_completed_with_two_trips,importance_of_local_pickup
+M02,educational_simulation,projector,one_evening_show,12,0,neighbor,show_completed,when_familiar_contacts_are_sufficient
+M03,educational_simulation,projector,weekend_show,25,900,rental,connection_failed,compatibility_and_kit_check

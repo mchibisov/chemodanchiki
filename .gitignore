@@ -38,9 +38,3 @@ build/
 *.pt
 *.pth
 *.h5
-
-# Original teaching materials stay local
-/Lekciya_*.pdf
-/Seminar_*.pdf
-/Seminar_*.html
-/START.html
