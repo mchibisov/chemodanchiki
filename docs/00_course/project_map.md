@@ -40,7 +40,7 @@
 | --- | --- | --- |
 | Пользователь и проблема | [С1](team.md), [С2](../01_product_discovery/product_vision.md) | Гипотеза и план; интервью ещё не проведены |
 | Рынок и ценность | [С3](../01_product_discovery/competitor_analysis.md), [С4](../04_mvp_and_backlog/mvp_scope.md) | Сравнение и VPC; преимущество не измерено |
-| Клиентский путь | [Текущий сценарий С2](../01_product_discovery/product_vision.md), [путь MVP С4](../04_mvp_and_backlog/mvp_scope.md) | Сценарии; полная CJM ещё не построена. [Истории и backlog С5](../04_mvp_and_backlog/product_backlog.md) подготовлены |
+| Клиентский путь | [Текущий сценарий С2](../01_product_discovery/product_vision.md), [путь MVP С4](../04_mvp_and_backlog/mvp_scope.md) | Сценарии; полная CJM ещё не построена. [Истории и backlog С5](../04_mvp_and_backlog/seminar_5.md) подготовлены |
 | Концепция MVP и AI | [С4](../04_mvp_and_backlog/mvp_scope.md) | Паспорт первой версии; разработка не начата. ИИ для выбранной проверки не нужен |
 | Метрики и проверка | [С4](../04_mvp_and_backlog/mvp_scope.md), [журнал пилота](../../data/raw/pilot.csv) | Способ измерения и предварительные пороги; результатов нет |
 | Экономика и решения | [Масштаб С3](../01_product_discovery/competitor_analysis.md), [журнал решений](../../feedback/revision_log.md) | Формулы с неизвестными; прибыльность не установлена |
@@ -85,4 +85,4 @@
 
 ## Ограничения и дальнейшие действия
 
-Провести интервью и согласовать условия выдачи; затем выполнить [ближайший план С5](../03_product_strategy/roadmap.md).
+Провести интервью и согласовать условия выдачи; затем выполнить [ближайший план С5](../04_mvp_and_backlog/seminar_5.md).

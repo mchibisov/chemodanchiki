@@ -36,11 +36,11 @@
 | С2 | [Проблема и план исследования](docs/01_product_discovery/product_vision.md) | Сегмент, сценарий, альтернативы, H1–H6 и вопросы |
 | С3 | [Альтернативы и масштаб](docs/01_product_discovery/competitor_analysis.md) | Четыре альтернативы, общие критерии, источники, позиционирование, TAM/SAM/SOM |
 | С4 | [Ценность и концепция MVP](docs/04_mvp_and_backlog/mvp_scope.md) | VPC, полный путь, гипотеза, S/N и предварительный порог |
-| С5 | [Истории и backlog](docs/04_mvp_and_backlog/product_backlog.md) | Три истории, три критерия и две подзадачи US-2; восемь работ с ответственными |
-| С5 | [Приоритизация RICE](docs/04_mvp_and_backlog/prioritization_rice.md) | Правила, три оценки, основания, один пересмотр и новый выбор |
-| С5 | [Ближайший план](docs/03_product_strategy/roadmap.md) | Зависимости, условные 12 часов, результат и отложенное |
+| С5 | [Заполненный шаблон](docs/04_mvp_and_backlog/seminar_5.md) · [JSON](docs/04_mvp_and_backlog/seminar_5.json) | Один штатный экспорт: истории, backlog, RICE, пересмотр, план и ревью |
 | С5 | [Учебные расчёты](assignments/304_rice_training.md) | Аудиторное задание и добровольная домашняя тренировка |
 | С6 | [Проверка и сдача](docs/00_course/submission_s6.md) | Статус по семинарам, доступ, срок и черновик письма |
+
+С5 заполнен по HTML-шаблону преподавателя v2.1. Markdown получен его кнопкой экспорта; JSON можно загрузить обратно через «Загрузить JSON» в исходном HTML. Остальные документы относятся к С1–С4 и правилам сдачи.
 
 ## Внешние материалы
 
@@ -51,7 +51,7 @@
 | С2 · сценарий и исследование | [С2](https://unidraw.io/app/board/63710db6393dd423c196) | [Исследование](docs/01_product_discovery/product_vision.md) |
 | С3 · альтернативы и масштаб | [С3](https://unidraw.io/app/board/641fc1917bc42daccb96) | [Альтернативы](docs/01_product_discovery/competitor_analysis.md) |
 | С4 · ценность и MVP | [С4](https://unidraw.io/app/board/c420680a6ca479d07329) | [MVP](docs/04_mvp_and_backlog/mvp_scope.md) |
-| С5 · backlog и выбор | [С5](https://unidraw.io/app/board/46509777c024d69b2614) · [PDF](assets/backlog_map.pdf) | [Backlog](docs/04_mvp_and_backlog/product_backlog.md), [RICE](docs/04_mvp_and_backlog/prioritization_rice.md) |
+| С5 · backlog и выбор | [С5](https://unidraw.io/app/board/46509777c024d69b2614) · [PDF](assets/backlog_map.pdf) | [Экспорт шаблона](docs/04_mvp_and_backlog/seminar_5.md) |
 
 Общая карта и доски С2–С5 открыты для просмотра по прямым ссылкам после входа в Unidraw; редактирование закрыто. Файлы PDF/SVG позволяют читать карты без сервиса.
 
@@ -61,7 +61,7 @@
 
 ## Состав репозитория
 
-Структура сохранена по [шаблону курса](https://gitverse.ru/amalrik/it-product-management-template): `docs/`, `data/`, `notebooks/`, `src/`, `assets/`, `assignments/`, `feedback/`, `mvp/`. Пустые каталоги — предусмотренные шаблоном места будущих этапов; они не обозначают выполненные задания.
+Структура сохранена по [шаблону курса](https://gitverse.ru/amalrik/it-product-management-template): `docs/`, `data/`, `notebooks/`, `src/`, `assets/`, `assignments/`, `feedback/`, `mvp/`. Пустые основные разделы оставлены для следующих этапов курса. В `mvp/` пока только описание статуса; папки для программных подсистем добавим при начале разработки.
 
 [Источники и требования](docs/00_course/requirements_and_sources.md) · [Данные и формы журналов](data/README.md) · [Журнал решений](feedback/revision_log.md) · [Регламент](repository_rules.md).
 
