@@ -61,7 +61,7 @@
 
 ## Состав репозитория
 
-Структура сохранена по [шаблону курса](https://gitverse.ru/amalrik/it-product-management-template): `docs/`, `data/`, `notebooks/`, `src/`, `assets/`, `assignments/`, `feedback/`, `mvp/`. Пустые каталоги — предусмотренные шаблоном места будущих этапов; они не обозначают выполненные задания.
+Структура сохранена по [шаблону курса](https://gitverse.ru/amalrik/it-product-management-template): `docs/`, `data/`, `notebooks/`, `src/`, `assets/`, `assignments/`, `feedback/`, `mvp/`. Пустые основные разделы оставлены для следующих этапов курса. В `mvp/` пока только описание статуса; папки для программных подсистем добавим при начале разработки.
 
 [Источники и требования](docs/00_course/requirements_and_sources.md) · [Данные и формы журналов](data/README.md) · [Журнал решений](feedback/revision_log.md) · [Регламент](repository_rules.md).
 
