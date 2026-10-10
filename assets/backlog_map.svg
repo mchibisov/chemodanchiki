@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
+<rect x="0" y="0" width="1600" height="1100" rx="0" fill="#f5f2e9"/>
+<text x="52" y="44.8" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#23392f">CHEMODANCHIKI / КОМАНДА 304 / С5 / 10.10.2026</text>
+<text x="52" y="121.4" font-family="Arial, sans-serif" font-size="43" font-weight="700" fill="#23392f">Сначала полный путь, затем улучшения</text>
+<text x="52" y="178.0" font-family="Arial, sans-serif" font-size="25" font-weight="400" fill="#23392f">Истории → обязательная основа → RICE → пересмотр → ближайший план</text>
+<rect x="52" y="240" width="484" height="307" rx="12" fill="#ffffff"/>
+<rect x="72" y="260" width="42" height="36" rx="6" fill="#dfea74"/>
+<text x="81" y="283.2" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#23392f">01</text>
+<text x="128" y="286.4" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#23392f">Три истории</text>
+<path d="M72 315 L516 315" stroke="#cbd1c6"/>
+<text x="72" y="353.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">US-1: полные условия в одной карточке.</text>
+<text x="72" y="381.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">US-2: два подтверждённых слота.</text>
+<text x="72" y="409.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">US-3: чек-лист и напоминание возврата.</text>
+<text x="72" y="437.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">US-2: успех, отказ, повторный запрос;</text>
+<text x="72" y="465.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">две подзадачи входят в одну оценку.</text>
+<rect x="558" y="240" width="484" height="307" rx="12" fill="#ffffff"/>
+<rect x="578" y="260" width="42" height="36" rx="6" fill="#dfea74"/>
+<text x="587" y="283.2" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#23392f">02</text>
+<text x="634" y="286.4" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#23392f">Обязательная основа</text>
+<path d="M578 315 L1022 315" stroke="#cbd1c6"/>
+<text x="578" y="353.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">WS-1: минимум три реальных интервью.</text>
+<text x="578" y="381.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">WS-2: предмет и согласованные условия.</text>
+<text x="578" y="409.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">WS-3: ручной цикл до возврата.</text>
+<text x="578" y="437.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">WS-4: журнал и правила S/N.</text>
+<text x="578" y="465.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">Эти работы нельзя исключить по RICE.</text>
+<rect x="1064" y="240" width="484" height="307" rx="12" fill="#ffffff"/>
+<rect x="1084" y="260" width="42" height="36" rx="6" fill="#dfea74"/>
+<text x="1093" y="283.2" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#23392f">03</text>
+<text x="1140" y="286.4" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#23392f">Одна модель RICE</text>
+<path d="M1084 315 L1528 315" stroke="#cbd1c6"/>
+<text x="1084" y="353.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">Цель: полный платный цикл, S/N.</text>
+<text x="1084" y="381.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">R: уникальные люди за 14 дней.</text>
+<text x="1084" y="409.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">I: влияние на одного участника.</text>
+<text x="1084" y="437.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">C: качество оснований, сейчас 50%.</text>
+<text x="1084" y="465.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">E: общие человеко-часы с проверкой.</text>
+<text x="1084" y="493.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">Все оценки предварительные.</text>
+<rect x="52" y="570" width="484" height="307" rx="12" fill="#ffffff"/>
+<rect x="72" y="590" width="42" height="36" rx="6" fill="#dfea74"/>
+<text x="81" y="613.2" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#23392f">04</text>
+<text x="128" y="616.4" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#23392f">Один пересмотр</text>
+<path d="M72 645 L516 645" stroke="#cbd1c6"/>
+<text x="72" y="683.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">Первый рейтинг: US-2 → US-1 → US-3.</text>
+<text x="72" y="711.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">E для US-2: 3 → 6 человеко-часов.</text>
+<text x="72" y="739.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">Причина: согласования и конфликты.</text>
+<text x="72" y="767.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">Новый рейтинг: US-1 → US-3 → US-2.</text>
+<text x="72" y="795.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">Баллы: 2,5 → 1,5 → 1,333.</text>
+<text x="72" y="823.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">Выбор: US-1 после подготовки основы.</text>
+<rect x="558" y="570" width="484" height="307" rx="12" fill="#ffffff"/>
+<rect x="578" y="590" width="42" height="36" rx="6" fill="#dfea74"/>
+<text x="587" y="613.2" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#23392f">05</text>
+<text x="634" y="616.4" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#23392f">Условный план: 12 часов</text>
+<path d="M578 645 L1022 645" stroke="#cbd1c6"/>
+<text x="578" y="683.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">Интервью: 4 ч; фонд: 2 ч.</text>
+<text x="578" y="711.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">Ручной путь и журнал: 3 ч.</text>
+<text x="578" y="739.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">US-1: 2 ч; проверка сдачи: 1 ч.</text>
+<text x="578" y="767.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">По 4 ч каждому, время не согласовано.</text>
+<text x="578" y="795.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">Итог: материалы и сценарный прототип.</text>
+<text x="578" y="823.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">14-дневный пилот — следующий этап.</text>
+<rect x="1064" y="570" width="484" height="307" rx="12" fill="#ffffff"/>
+<rect x="1084" y="590" width="42" height="36" rx="6" fill="#dfea74"/>
+<text x="1093" y="613.2" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#23392f">06</text>
+<text x="1140" y="616.4" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#23392f">Что ещё предстоит</text>
+<path d="M1084 645 L1528 645" stroke="#cbd1c6"/>
+<text x="1084" y="683.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">Реальные интервью и ревью команды.</text>
+<text x="1084" y="711.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">Подтверждение владельца и предмета.</text>
+<text x="1084" y="739.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">Согласование времени участников.</text>
+<text x="1084" y="767.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">Прогон внутри команды ≠ аренда.</text>
+<text x="1084" y="795.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">Нет предмета — нет реальной выдачи.</text>
+<text x="1084" y="823.0" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#23392f">Порог нельзя менять после результатов.</text>
+<path d="M52 940 L1548 940" stroke="#cbd1c6"/>
+<text x="52" y="990.4" font-family="Arial, sans-serif" font-size="23" font-weight="400" fill="#23392f">RICE сравнивает улучшения на общей основе; сумма баллов не является планом релиза.</text>
+<text x="52" y="1041.0" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#23392f">304 · 15.27Д-ИСТ03/25б · Чибисов / Титов / Фролов</text>
+</svg>
