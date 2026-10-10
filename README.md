@@ -53,7 +53,7 @@
 | С4 · ценность и MVP | [С4](https://unidraw.io/app/board/c420680a6ca479d07329) | [MVP](docs/04_mvp_and_backlog/mvp_scope.md) |
 | С5 · backlog и выбор | [С5](https://unidraw.io/app/board/46509777c024d69b2614) · [PDF](assets/backlog_map.pdf) | [Backlog](docs/04_mvp_and_backlog/product_backlog.md), [RICE](docs/04_mvp_and_backlog/prioritization_rice.md) |
 
-Доски С2–С4 и общая карта открыты по прямым ссылкам после входа в Unidraw; редактирование закрыто. Новая доска С5 пока доступна только владельцу: просмотр по ссылке ожидает согласования. Файлы PDF/SVG позволяют читать карты без сервиса.
+Общая карта и доски С2–С5 открыты для просмотра по прямым ссылкам после входа в Unidraw; редактирование закрыто. Файлы PDF/SVG позволяют читать карты без сервиса.
 
 ## Фактическое состояние
 

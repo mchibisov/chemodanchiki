@@ -2,7 +2,7 @@
 
 ## Ссылка на визуальный материал
 
-[С5 в Unidraw](https://unidraw.io/app/board/46509777c024d69b2614) · [Карта С5: PDF](../../assets/backlog_map.pdf) · [SVG](../../assets/backlog_map.svg). Доска С5 пока доступна владельцу; локальные копии открыты без аккаунта.
+[С5 в Unidraw](https://unidraw.io/app/board/46509777c024d69b2614) · [Карта С5: PDF](../../assets/backlog_map.pdf) · [SVG](../../assets/backlog_map.svg). Просмотр доски по ссылке требует входа; локальные копии открыты без аккаунта.
 
 ## Цель
 
