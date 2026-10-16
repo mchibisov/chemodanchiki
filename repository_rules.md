@@ -1,6 +1,6 @@
 # Правила репозитория
 
-Используем [регламент преподавателя](https://gitverse.ru/amalrik/it-product-management-template/content/master/repository_rules.md) и сохраняем папки его шаблона.
+Используем [регламент преподавателя](https://gitverse.ru/amalrik/it-product-management-template/content/master/repository_rules.md) и названия разделов его шаблона. Пустые каталоги добавим, когда появятся материалы.
 
 Документы размещаем в `docs/`, карты в `assets/`, записи исследования в `data/`. Ссылки на результаты и доски собираем в README.
 
