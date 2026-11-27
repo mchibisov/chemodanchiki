@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Демонстрационный каталог аренды вещей для студентов РЭУ на Ботанической, 11">
+<title>Чемоданчики · Библиотека вещей</title>
+<link rel="stylesheet" href="style.css">
+<script src="catalog.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="shell nav">
+<a class="brand" href="#"><span aria-hidden="true">✳</span> Чемоданчики</a>
+<nav aria-label="Навигация"><a href="#catalog">Каталог</a><a href="#process">Как это работает</a></nav>
+<button id="open-cart" class="outline" type="button">Мой список <span id="cart-count">0</span></button>
+</div></header>
+<main class="shell">
+<section class="hero" aria-labelledby="hero-title">
+<div class="hero-text"><p class="eyebrow">РЭУ · Ботаническая, 11</p>
+<h1 id="hero-title">Вещи нужны.<br>Покупать — <em>не всегда.</em></h1>
+<p>Проектор на вечер, чемодан на выходные, дрель на час. Выберите вещи и узнайте полную стоимость аренды рядом с общежитием.</p>
+<a class="button primary" href="#catalog">Выбрать вещи</a>
+</div><div class="hero-image" role="img" aria-label="Портативный проектор"><span>Вещь на время</span></div>
+</section>
+<section id="catalog" aria-labelledby="catalog-title">
+<div class="section-heading"><div><p class="eyebrow">Демонстрационный каталог</p><h2 id="catalog-title">Что вам пригодится?</h2></div><p>От 180 ₽ в сутки · Залог возвращается после проверки</p></div>
+<div class="filters">
+<div id="categories" class="categories" aria-label="Категория"></div>
+<div class="lookup"><label>Поиск<input id="search" type="search" placeholder="Название или задача"></label>
+<label>Сортировка<select id="sort"><option value="featured">По умолчанию</option><option value="low">Сначала дешевле</option><option value="high">Сначала дороже</option></select></label></div>
+</div>
+<p id="result-count" class="muted" aria-live="polite"></p><div id="products" class="grid"></div>
+</section>
+<section id="process" aria-labelledby="process-title"><h2 id="process-title">Как устроена аренда</h2>
+<ol class="steps"><li><strong>Выберите вещи и даты</strong><p>Добавьте несколько предметов в список и задайте общий срок.</p></li><li><strong>Сверьте стоимость</strong><p>От трёх суток действует скидка 15% на аренду. Залог указан отдельной строкой.</p></li><li><strong>Проверьте комплект при выдаче</strong><p>При возврате координатор сверит комплект и закроет расчёты.</p></li></ol>
+</section>
+</main>
+<footer><div class="shell"><strong>Чемоданчики · Команда 304</strong><p>Учебный прототип. Ассортимент, цены, скидка и наличие демонстрационные. Заявки и платежи не отправляются.</p></div></footer>
+<dialog id="item-dialog" aria-labelledby="item-name"><div class="dialog-top"><h2 id="item-name"></h2><button type="button" class="close outline" aria-label="Закрыть">×</button></div><div id="item-content"></div></dialog>
+<dialog id="cart-dialog" aria-labelledby="cart-title"><div class="dialog-top"><h2 id="cart-title">Мой список</h2><button type="button" class="close outline" aria-label="Закрыть">×</button></div>
+<form id="quote-form"><div class="dates"><label>Дата получения<input id="start" required type="date"></label><label>Дата возврата<input id="end" required type="date"></label></div>
+<p class="muted">Минимум одни сутки. Возврат в то же время суток.</p><div id="cart-list"></div>
+<p id="cart-error" class="error" role="status"></p><div id="totals" aria-live="polite"></div>
+<button class="primary" id="quote-button" type="submit">Сформировать расчёт</button>
+<p id="quote-status" aria-live="polite"></p></form></dialog>
+<noscript><p class="shell">Чтобы открыть каталог и посчитать аренду, включите JavaScript.</p></noscript>
+</body>
+</html>
