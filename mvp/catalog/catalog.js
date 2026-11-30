@@ -20,7 +20,8 @@ const cartDialog = find('cart-dialog');
 const itemDialog = find('item-dialog');
 const start = find('start');
 const end = find('end');
-const today = new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Moscow'}).format(new Date());
+const moscowToday = () => new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Moscow'}).format(new Date());
+const today = moscowToday();
 const nextDay = day => new Date(Date.parse(day) + unit).toISOString().slice(0,10);
 let category = 'Все вещи';
 let chosen = new Set();
@@ -108,7 +109,6 @@ function quote(items, days) {
 function renderCart() {
   const items = [...chosen].map(id => byId.get(id));
   find('cart-count').textContent = items.length;
-  find('quote-status').textContent = '';
   find('cart-list').innerHTML = items.length ? items.map(item =>
     '<div class="cart-row"><div><strong>' + item.name + '</strong><small>' + rub(item.price) +
     ' / сутки · залог ' + rub(item.deposit) + '</small></div><button type="button" class="outline" data-remove="' +
@@ -116,9 +116,8 @@ function renderCart() {
   ).join('') : '<p class="empty">Список пуст. Добавьте вещь из каталога.</p>';
 
   const days = (Date.parse(end.value) - Date.parse(start.value)) / unit;
-  const valid = start.value >= today && Number.isInteger(days) && days >= 1 && days <= 7;
+  const valid = start.value >= moscowToday() && Number.isInteger(days) && days >= 1 && days <= 7;
   find('cart-error').textContent = valid ? '' : 'Укажите период от 1 до 7 суток, начиная с сегодняшней даты или позже.';
-  find('quote-button').disabled = !valid || !items.length;
   find('totals').innerHTML = '';
   if (!valid || !items.length) return false;
 
@@ -178,9 +177,6 @@ find('cart-list').addEventListener('click', event => {
   setChosen(button.dataset.remove,false);
   (find('cart-list').querySelector('button') || start).focus();
 });
-find('quote-form').addEventListener('submit', event => {
-  event.preventDefault();
-  if (renderCart()) find('quote-status').textContent = 'Расчёт готов. Это демонстрация, заявка не отправлена.';
-});
+find('quote-form').addEventListener('submit', event => event.preventDefault());
 renderCatalog();
 renderCart();

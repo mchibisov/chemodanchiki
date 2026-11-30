@@ -19,6 +19,7 @@
 <div class="hero-text"><p class="eyebrow">РЭУ · Ботаническая, 11</p>
 <h1 id="hero-title">Вещи нужны.<br>Покупать — <em>не всегда.</em></h1>
 <p>Проектор на вечер, чемодан на выходные, дрель на час. Выберите вещи и узнайте полную стоимость аренды рядом с общежитием.</p>
+<p class="demo-note">Учебная демонстрация: заявки и платежи не принимаются.</p>
 <a class="button primary" href="#catalog">Выбрать вещи</a>
 </div><div class="hero-image" role="img" aria-label="Портативный проектор"><span>Вещь на время</span></div>
 </section>
@@ -33,6 +34,7 @@
 </section>
 <section id="process" aria-labelledby="process-title"><h2 id="process-title">Как устроена аренда</h2>
 <ol class="steps"><li><strong>Выберите вещи и даты</strong><p>Добавьте несколько предметов в список и задайте общий срок.</p></li><li><strong>Сверьте стоимость</strong><p>От трёх суток действует скидка 15% на аренду. Залог указан отдельной строкой.</p></li><li><strong>Проверьте комплект при выдаче</strong><p>При возврате координатор сверит комплект и закроет расчёты.</p></li></ol>
+<div class="scenario"><div><h3>Как проходят выдача и возврат</h3><p>Пройдите учебный сценарий аренды проектора от выбора времени до возврата залога.</p></div><a class="button outline" href="../prototype.html">Открыть сценарий проектора</a></div>
 </section>
 </main>
 <footer><div class="shell"><strong>Чемоданчики · Команда 304</strong><p>Учебный прототип. Ассортимент, цены, скидка и наличие демонстрационные. Заявки и платежи не отправляются.</p></div></footer>
@@ -41,8 +43,7 @@
 <form id="quote-form"><div class="dates"><label>Дата получения<input id="start" required type="date"></label><label>Дата возврата<input id="end" required type="date"></label></div>
 <p class="muted">Минимум одни сутки. Возврат в то же время суток.</p><div id="cart-list"></div>
 <p id="cart-error" class="error" role="status"></p><div id="totals" aria-live="polite"></div>
-<button class="primary" id="quote-button" type="submit">Сформировать расчёт</button>
-<p id="quote-status" aria-live="polite"></p></form></dialog>
+<p class="muted">Расчёт обновляется автоматически. Заявка не отправляется.</p></form></dialog>
 <noscript><p class="shell">Чтобы открыть каталог и посчитать аренду, включите JavaScript.</p></noscript>
 </body>
 </html>

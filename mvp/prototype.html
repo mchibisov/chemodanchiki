@@ -3,19 +3,11 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Проектор на выходные · Библиотека редких вещей</title>
-<style>
-:root { color-scheme:light; font:17px/1.55 "Segoe UI",Arial,sans-serif; color:#17382e; background:#f3f1e9; }
-* {box-sizing:border-box} body {margin:0} header,main {max-width:840px;margin:auto;padding:22px clamp(16px,5vw,56px)}
-header {border-bottom:1px solid #b8c5b7;display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap} header strong{font-size:1rem} header span,.note{font-size:.9rem;color:#4a6156}
-h1 {font:600 clamp(34px,7vw,62px)/1.06 Georgia,serif;letter-spacing:-.04em;margin:18px 0 12px} h2{font:600 26px/1.2 Georgia,serif;margin:0 0 18px}
-section {background:#fffef9;border:1px solid #c3cfc3;padding:clamp(18px,4vw,32px);border-radius:14px;margin:20px 0}
-dl {display:grid;grid-template-columns:minmax(95px,.7fr) 2fr;gap:9px 18px;margin:0} dt{color:#50675c} dd{margin:0;font-weight:600} fieldset{border:0;padding:0;margin:0 0 14px} legend{font-weight:650;margin-bottom:8px} label{display:block;padding:6px 0} input{accent-color:#17664c} button {font:inherit;font-weight:600;color:white;background:#185b45;border:0;border-radius:7px;padding:10px 18px;cursor:pointer;margin:4px 8px 0 0}
-button.secondary{color:#275540;background:#e7eee4} button:disabled{background:#c7d1c6;color:#42574a;cursor:default}
-button:focus-visible, input:focus-visible {outline:3px solid #b77c20;outline-offset:3px} [hidden]{display:none!important}
-</style>
+<link rel="stylesheet" href="prototype.css">
+<script src="prototype.js" defer></script>
 </head>
 <body>
-<header><strong>Библиотека редких вещей</strong><span>Команда 304 · Демопрототип</span></header>
+<header><a href="catalog/index.html">← К каталогу</a><strong>Чемоданчики</strong><span>Учебный сценарий</span></header>
 <main>
 <h1>Проектор на выходные</h1>
 <p>Учебный пример для общежития на Ботанической, 11. Все условия условные. Деньги и реальные заявки не принимаются.</p>
@@ -24,79 +16,5 @@ button:focus-visible, input:focus-visible {outline:3px solid #b77c20;outline-off
 <h2 id="stage"></h2><div id="content"></div>
 </section>
 </main>
-<script>
-const details = [
-  ['Аренда', '1 200 ₽ за весь срок, с пятницы по воскресенье.'],
-  ['Залог', '2 000 ₽ при получении, возврат после проверки комплекта.'],
-  ['Комплект', 'Проектор, кабель питания и HDMI-кабель.'],
-  ['Получение', 'В пятницу в холле в 18:00 или в 19:00, после подтверждения.'],
-  ['Возврат', 'В воскресенье до 18:00, в тот же холл.']
-];
-const offer = document.getElementById('offer');
-const group = new URLSearchParams(location.search).get('v');
-if (group === 'A') {
-  const paragraph = document.createElement('p');
-  paragraph.textContent = details.map(([label,value]) => label + ' — ' + value).join(' ');
-  offer.append(paragraph);
-} else {
-  const list = document.createElement('dl');
-  for (const [label,value] of details) {
-    const term = document.createElement('dt');
-    const description = document.createElement('dd');
-    term.textContent = label;
-    description.textContent = value;
-    list.append(term, description);
-  }
-  offer.append(list);
-}
-const title = document.getElementById('stage');
-const content = document.getElementById('content');
-let slot = '';
-function show(heading, html) {
-  title.textContent = heading;
-  content.innerHTML = html;
-}
-function action(label, callback, secondary = false) {
-  const button = document.createElement('button');
-  button.type = 'button';
-  button.textContent = label;
-  if (secondary) button.className = 'secondary';
-  button.addEventListener('click',callback);
-  content.append(button);
-  return button;
-}
-function start() {
-  slot = '';
-  show('Выберите время получения','<fieldset><legend>Пятница</legend><label><input type="radio" name="slot" value="18:00"> 18:00</label><label><input type="radio" name="slot" value="19:00"> 19:00</label></fieldset>');
-  const submit = action('Запросить слот', requestSlot);
-  submit.disabled = true;
-  content.querySelectorAll('[name=slot]').forEach(input => input.addEventListener('change', () => {slot = input.value;submit.disabled = false;}));
-  action('Условия не подходят', () => finish('Отказ от предложения','Вы завершили учебный сценарий до бронирования.'),true);
-}
-function requestSlot() {
-  show('Ожидает подтверждения','<p>Запрошено время '+slot+'. В пилоте координатор сверит расписание с владельцем. Для демонстрации выберите его ответ.</p>');
-  action('Слот свободен', handover);
-  action('Слот занят', () => finish('Слот занят','Бронь не создана. Можно выбрать другое время.'),true);
-}
-function handover() {
-  show('Выдача в '+slot,'<p>Место — холл. Проверьте изображение, кабель питания и HDMI. По условиям примера при получении понадобятся 3 200 ₽, включая возвратный залог.</p>');
-  action('Комплект исправен',use);
-  action('Есть неисправность',() => finish('Выдача остановлена','Координатор согласует замену или отмену и возврат полученных средств.'),true);
-}
-function use() {
-  show('Результат использования','<p>Удалось провести показ к нужному сроку?</p>');
-  action('Да, показ состоялся',() => returnItem(true));
-  action('Нет, задача не выполнена',() => returnItem(false),true);
-}
-function returnItem(success) {
-  show('Возврат в воскресенье','<p>До 18:00 верните проектор и оба кабеля в холл. Координатор сверяет комплект и согласует расчёт.</p>');
-  action('Комплект и залог возвращены',() => finish('Расчёты закрыты',success ? 'В учебном сценарии показ состоялся, комплект и залог возвращены.' : 'Комплект и залог возвращены. Задача участника осталась невыполненной.'));
-  action('Есть расхождение',() => finish('Возврат требует проверки','Координатор сверяет комплект и расчёты с владельцем и арендатором. Случай остаётся открытым.'),true);
-}
-function finish(heading, message) {
-  show(heading,'<p>'+message+'</p>');
-  action('Начать заново',start,true);
-}
-start();
-</script>
+
 </body></html>
