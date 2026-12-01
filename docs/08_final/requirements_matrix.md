@@ -7,7 +7,7 @@
 | Критерий | На этапе С1–С5 | Сейчас | Материал и комментарий |
 |---|---|---|---|
 | Пользователь, сегмент, проблема и JTBD | Есть | Есть | [docs/01_product_discovery/product_vision.md](../01_product_discovery/product_vision.md) и [docs/02_user_research/customer_journey_map.md](../02_user_research/customer_journey_map.md). Выборка ограничена жителями одного общежития с недавней разовой задачей |
-| Исследования и подтверждения проблемы | Частично | Частично | Команда сообщила, что провела интервью. [С2](../01_product_discovery/product_vision.md) описывает отбор и вопросы. Для сверки выводов по этому пункту нужна обезличенная сводка интервью. Отзыв преподавателя касается сегмента |
+| Исследования и подтверждения проблемы | Частично | Частично | Команда сообщила, что провела интервью. [С2](../01_product_discovery/product_vision.md) описывает отбор и вопросы. [Сводка](../02_user_research/rapid_interviews.md#сводка-для-продуктовой-книги) ожидает обезличенных первичных записей |
 | Рынок: TAM, SAM, SOM | Частично | Есть | [docs/01_product_discovery/competitor_analysis.md](../01_product_discovery/competitor_analysis.md) → [docs/01_product_discovery/market_estimate.md](../01_product_discovery/market_estimate.md). Раньше — формулы и пример SOM, теперь — численная сценарная оценка трёх уровней |
 | Единицы, период, источники, допущения, способ расчёта | Частично | Есть | [docs/01_product_discovery/market_estimate.md](../01_product_discovery/market_estimate.md). Уникальные люди за 12 месяцев, две внешние базы с годами, отдельные допущения о спросе и предел выдач |
 | Конкуренты, альтернативы и причины выбора | Есть | Есть | [docs/01_product_discovery/competitor_analysis.md](../01_product_discovery/competitor_analysis.md), [assets/alternatives_map.pdf](../../assets/alternatives_map.pdf). Четыре альтернативы, сравнение затрат, усилий и доверия. Причины предпочтения локальной аренды пока гипотетические |
@@ -26,14 +26,23 @@
 | A/B: заранее выбранная метрика | Нет | Есть | [docs/07_analytics/ab_test.md](../07_analytics/ab_test.md). Метрика и правила пропусков сформулированы для будущего запуска. Протокол следует зафиксировать до показа |
 | A/B: фактические данные и результат | Нет | Нет | [data/ab_observations.csv](../../data/ab_observations.csv), [docs/07_analytics/ab_test.md](../07_analytics/ab_test.md). Числители, знаменатели и разница не определены |
 | A/B: вывод и ограничения | Нет | Частично | [docs/07_analytics/ab_test.md](../07_analytics/ab_test.md). Есть ограничения и правила интерпретации. Сделать вывод о сравнении A и B пока невозможно |
-| Полный бэклог выбранного MVP, User Stories, собственная RICE | Есть | Есть | [docs/04_mvp_and_backlog/seminar_5.md](../04_mvp_and_backlog/seminar_5.md), [docs/04_mvp_and_backlog/seminar_5.json](../04_mvp_and_backlog/seminar_5.json), [docs/04_mvp_and_backlog/product_backlog.md](../04_mvp_and_backlog/product_backlog.md). Восемь пакетов, три истории улучшений, пересмотр RICE, критерии готовности |
+| Полный бэклог выбранного MVP, User Stories, собственная RICE | Есть | Есть | [Бэклог](../04_mvp_and_backlog/product_backlog.md), [расчёт RICE](../04_mvp_and_backlog/prioritization_rice.md) и [экспорт С5](../04_mvp_and_backlog/seminar_5.json). Восемь пакетов, три истории улучшений, пересмотр RICE, критерии готовности |
+| Дорожная карта | Частично | Есть | [Этапы, сроки, ответственные и условия перехода](../03_product_strategy/roadmap.md) |
 | Текущий прототип: ссылка, сценарий, статус | Нет | Есть | [mvp/catalog/index.html](../../mvp/catalog/index.html) — каталог из шести вещей, выбор дат, скидка и расчёт залога. [mvp/prototype.html](../../mvp/prototype.html) — демонстрация выдачи и возврата проектора. Для реальной аренды нужны подтверждённое наличие и согласие владельца |
-| AI: роль, данные, качество, последствия ошибок, статус | Частично | Есть | [team_304_variant_4_classification.ipynb](../../team_304_variant_4_classification.ipynb) → [docs/06_ai_product/ai_solution_concept.md](../06_ai_product/ai_solution_concept.md). Описаны ручная база, кандидат на автоматизацию, TP/FP/FN и оценка. Статус продукта — концепция, измеренного качества на арендах нет |
+| AI: роль, данные, качество, последствия ошибок, статус | Частично | Есть | [Учебный ноутбук](../../team_304_variant_4_classification.ipynb) и [концепция AI](../06_ai_product/ai_solution_concept.md). Описаны ручная база, кандидат на автоматизацию, TP/FP/FN и оценка. Статус продукта — концепция, измеренного качества на арендах нет |
 | Метрики: воронка | Частично | Есть | [docs/04_mvp_and_backlog/mvp_scope.md](../04_mvp_and_backlog/mvp_scope.md) → [docs/07_analytics/product_metrics.md](../07_analytics/product_metrics.md), [data/pilot_log.csv](../../data/pilot_log.csv). Указаны события, знаменатели и причины потерь для Q → N → C → H → U → S. Фактических конверсий нет |
+| Панель KPI | Частично | Есть | [Показатели и цели пилота и A/B](../07_analytics/kpi_dashboard.md). Фактические значения ожидают наблюдений |
 | Полная экономическая модель и P&L | Частично | Есть | [Экономика и чувствительность](../03_product_strategy/unit_economics.md) · [С9 и план на 12 месяцев](../00_course/S9_304.xlsx). Учтены оборот, выплаты владельцам, затраты, привлечение, прибыль и денежный поток |
 | Командные решения и выводы | Есть | Есть | [feedback/revision_log.md](../../feedback/revision_log.md), [docs/08_final/team_decisions.md](team_decisions.md). Сужение сегмента и пересмотр очередности связаны с источниками |
-| Вклад каждого участника | Частично | Частично | [docs/00_course/team.md](../00_course/team.md), [docs/08_final/team_decisions.md](team_decisions.md). Приведены коммиты для двух аккаунтов и плановые роли всех трёх. Для Михаила не найден индивидуально атрибутированный результат |
+| Вклад каждого участника | Частично | Частично | [Решения и роли](team_decisions.md) содержат коммиты для двух аккаунтов и распределение задач. Для роли Михаила добавлен [чек-лист](../04_mvp_and_backlog/projector_handover_checklist.md). Подтверждение выполнения этой роли в пилоте ожидает записей |
 
-## Ориентир по структуре курса
+## Что нужно для закрытия оставшихся пунктов
 
-В [продуктовой книге](final_report.md) собраны рынок, путь клиента, MVP, аналитика, экономика и AI. В архиве семинаров рядом с каждой доской есть PDF-копия. [Шаблон преподавателя](https://gitverse.ru/amalrik/it-product-management-template).
+| Материал | Что добавить | Где обновить результат |
+|---|---|---|
+| Интервью | Обезличенные записи с контекстом последней задачи, выбранной альтернативой и трудностями | [Сводка интервью](../02_user_research/rapid_interviews.md) |
+| A/B-тест | Фактические назначения и ответы по обоим вариантам | [Журнал наблюдений](../../data/ab_observations.csv) и [протокол](../07_analytics/ab_test.md) |
+| Пилот аренды | Записи о предложениях, подтверждениях, выдачах, возвратах и причинах отказов | [Журнал пилота](../../data/pilot_log.csv) и [панель KPI](../07_analytics/kpi_dashboard.md) |
+| Вклад участников | Артефакты выполненной работы или записи по согласованию с владельцами, выдаче и возврату | [Решения и вклад команды](team_decisions.md) |
+
+В [продуктовой книге](final_report.md) собраны рынок, путь клиента, MVP, аналитика, экономика и AI. В [архиве семинаров](../../README.md#архив-семинаров) рядом с каждой доской есть PDF-копия. [Шаблон преподавателя](https://gitverse.ru/amalrik/it-product-management-template).
