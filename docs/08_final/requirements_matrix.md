@@ -7,7 +7,7 @@
 | Критерий | На этапе С1–С5 | Сейчас | Материал и комментарий |
 |---|---|---|---|
 | Пользователь, сегмент, проблема и JTBD | Есть | Есть | [docs/01_product_discovery/product_vision.md](../01_product_discovery/product_vision.md) и [docs/02_user_research/customer_journey_map.md](../02_user_research/customer_journey_map.md). Выборка ограничена жителями одного общежития с недавней разовой задачей |
-| Исследования и подтверждения проблемы | Частично | Частично | Команда сообщила, что провела интервью. [С2](../01_product_discovery/product_vision.md) описывает отбор и вопросы. [Сводка](../02_user_research/rapid_interviews.md#сводка-для-продуктовой-книги) ожидает обезличенных первичных записей |
+| Исследования и подтверждения проблемы | Частично | Есть | [С2](../01_product_discovery/product_vision.md) описывает отбор и вопросы. [Записи и сводка](../02_user_research/interview_results.md) описывают три эпизода и трудности участников |
 | Рынок: TAM, SAM, SOM | Частично | Есть | [docs/01_product_discovery/competitor_analysis.md](../01_product_discovery/competitor_analysis.md) → [docs/01_product_discovery/market_estimate.md](../01_product_discovery/market_estimate.md). Раньше — формулы и пример SOM, теперь — численная сценарная оценка трёх уровней |
 | Единицы, период, источники, допущения, способ расчёта | Частично | Есть | [docs/01_product_discovery/market_estimate.md](../01_product_discovery/market_estimate.md). Уникальные люди за 12 месяцев, две внешние базы с годами, отдельные допущения о спросе и предел выдач |
 | Конкуренты, альтернативы и причины выбора | Есть | Есть | [docs/01_product_discovery/competitor_analysis.md](../01_product_discovery/competitor_analysis.md), [assets/alternatives_map.pdf](../../assets/alternatives_map.pdf). Четыре альтернативы, сравнение затрат, усилий и доверия. Причины предпочтения локальной аренды пока гипотетические |
@@ -40,7 +40,6 @@
 
 | Материал | Что добавить | Где обновить результат |
 |---|---|---|
-| Интервью | Обезличенные записи с контекстом последней задачи, выбранной альтернативой и трудностями | [Сводка интервью](../02_user_research/rapid_interviews.md) |
 | A/B-тест | Фактические назначения и ответы по обоим вариантам | [Журнал наблюдений](../../data/ab_observations.csv) и [протокол](../07_analytics/ab_test.md) |
 | Пилот аренды | Записи о предложениях, подтверждениях, выдачах, возвратах и причинах отказов | [Журнал пилота](../../data/pilot_log.csv) и [панель KPI](../07_analytics/kpi_dashboard.md) |
 | Вклад участников | Артефакты выполненной работы или записи по согласованию с владельцами, выдаче и возврату | [Решения и вклад команды](team_decisions.md) |
